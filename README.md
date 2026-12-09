@@ -6,7 +6,7 @@
 
 In this synthetic inspection problem, every row and column of a 5 × 5 tile contains two filled cells. **2,040 objects** fit those ten readings. One More View returns two concrete witnesses that disagree in **20 of 25 cells**. It then scores six possible next measurements. For the hidden tile in the demo, a 45° exposure leaves 18 possibilities. A recommended −26.6° exposure identifies the object in one shot.
 
-**Try it:** Download [demo.html](demo.html) and open it in any modern browser. Pick different scans and compare their outcomes. This offline replay contains precomputed branches for one fixed object. The Python solver and Runpod endpoint accept new measurements.
+**[Open the interactive scan planner](https://sejain-lgtm.github.io/one-more-view/demo.html)** or download [demo.html](demo.html) to run it offline. Pick different scans and compare their outcomes. This offline replay contains precomputed branches for one fixed object. The Python solver and Runpod endpoint accept new measurements.
 
 ## From paper to endpoint
 
