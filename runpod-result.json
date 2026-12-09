@@ -1,0 +1,182 @@
+{
+  "choices": [
+    {
+      "angle": -26.6,
+      "direction": [
+        2,
+        -1
+      ],
+      "expected_remaining": 2.1696078431372547,
+      "outcomes": 1300,
+      "worst_remaining": 8
+    },
+    {
+      "angle": 26.6,
+      "direction": [
+        2,
+        1
+      ],
+      "expected_remaining": 2.1696078431372547,
+      "outcomes": 1300,
+      "worst_remaining": 8
+    },
+    {
+      "angle": -63.4,
+      "direction": [
+        1,
+        -2
+      ],
+      "expected_remaining": 2.1696078431372547,
+      "outcomes": 1300,
+      "worst_remaining": 8
+    },
+    {
+      "angle": 63.4,
+      "direction": [
+        1,
+        2
+      ],
+      "expected_remaining": 2.1696078431372547,
+      "outcomes": 1300,
+      "worst_remaining": 8
+    },
+    {
+      "angle": -45,
+      "direction": [
+        1,
+        -1
+      ],
+      "expected_remaining": 7.966666666666667,
+      "outcomes": 478,
+      "worst_remaining": 38
+    },
+    {
+      "angle": 45,
+      "direction": [
+        1,
+        1
+      ],
+      "expected_remaining": 7.966666666666667,
+      "outcomes": 478,
+      "worst_remaining": 38
+    }
+  ],
+  "count": 2040,
+  "differing_cells": 20,
+  "occupancy": [
+    [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ]
+  ],
+  "row_compatible": 100000,
+  "status": "ambiguous",
+  "witnesses": [
+    [
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ]
+  ],
+  "worker": "27ytenjzqgoqtu"
+}
